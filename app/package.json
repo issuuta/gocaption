@@ -1,0 +1,16 @@
+{
+ "name": "gocaption",
+ "productName": "GoCaption",
+ "version": "1.2.1",
+ "description": "고캡션 GoCaption",
+ "author": "issuuta",
+ "main": "main.js",
+ "dependencies": {
+  "node-llama-cpp": "3.22.5",
+  "onnxruntime-node": "1.23.2",
+  "transcribe-cpp": "0.6.0"
+ },
+ "devDependencies": {
+  "electron": "45.8.2"
+ }
+}

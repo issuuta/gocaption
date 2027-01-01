@@ -1,0 +1,32 @@
+고캡션 GoCaption이 쓰는 것 / Components used by GoCaption
+
+KoASR-Nano-450M V5.1.3 (Q8_0 GGUF), Woonggi Min, Apache License 2.0
+  https://huggingface.co/minpeter/koasr-nano-450m-gguf
+  Based on Cohere Transcribe 2 Nano, Cohere and Cohere Labs, Apache License 2.0
+  https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano
+  Training data attribution: KoASR-DATA_ATTRIBUTION.md
+Cohere Transcribe 2 Nano (Q8_0 GGUF), Cohere and Cohere Labs, Apache License 2.0
+  https://huggingface.co/handy-computer/cohere-transcribe-2.0-nano-gguf
+GigaAM-Multilingual-v2 (Q8_0 GGUF), ai-sage, MIT License
+  https://huggingface.co/handy-computer/gigaam-multilingual-v2-e2e-rnnt-gguf
+Qwen3-ASR-0.6B (Q8_0 GGUF), Qwen team, Alibaba Cloud, Apache License 2.0
+  https://huggingface.co/handy-computer/Qwen3-ASR-0.6B-gguf
+XLS-R Lao ASR, SiangLao, Apache License 2.0
+  https://huggingface.co/SiangLao/xls-r-lao-asr
+  Changed: the app converts the downloaded weights to 8-bit integers (lao.bin) and runs them with its own graph (lao.onnx).
+Hy-MT3-1.8B (Q4_K_M GGUF), Tencent, Apache License 2.0
+  https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF
+Gemma 4 E2B IT (QAT GGUF by Unsloth), Google DeepMind, Apache License 2.0
+  https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF
+The model files above are not included in this package. The app downloads each one from its address only when you choose it.
+Silero VAD v6.2, Silero Team, MIT License
+transcribe.cpp 0.6.0, MIT License / ggml, MIT License / miniz, MIT License
+node-llama-cpp 3.22.5, MIT License / llama.cpp, MIT License
+ONNX Runtime 1.23.2, Microsoft, MIT License
+Koffi, MIT License
+Other Node.js modules: node-modules-LICENSES.txt
+Electron and Chromium, see electron-LICENSE.txt and chromium-LICENSES.html
+Pretendard, Kil Hyung-jin, SIL Open Font License 1.1
+Gamja Flower, YoonDesign Inc., SIL Open Font License 1.1 (used on the blackboard)
+Microsoft Visual C++ Runtime 14.51 (msvcp140, msvcp140_1, msvcp140_atomic_wait, vcruntime140, vcruntime140_1), (c) Microsoft Corporation
+Except for the Lao model, the model files are unmodified; the app only renames them.

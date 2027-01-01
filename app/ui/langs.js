@@ -1,0 +1,26 @@
+'use strict';
+// 앱이 다루는 언어와 받는 파일. 화면과 본체가 함께 쓴다. 수준: a 잘 됨, b 쓸 만함, c 시험용, d 재 보지 않음
+(() => {
+const HF = 'https://huggingface.co/';
+// size와 sha는 받는 파일, out은 라오어처럼 받은 뒤 줄여 쓰는 파일이다
+const PACKS = [
+ { id: 'ko', kind: 'asr', tier: 'a', file: 'speech.gguf', langs: ['ko'], url: HF + 'minpeter/koasr-nano-450m-gguf/resolve/f052263e538c844f503483e1acc9aaec262c75d9/koasr-nano-450m-v5.1.3-Q8_0.gguf', size: 527797280, sha: '6d622caeccf1562ae0ba5a58f62c0210abed43f0be16b093015fbf25ab18c93d' },
+ { id: 'west', kind: 'asr', tier: 'a', file: 'cohere-nano.gguf', langs: ['en', 'zh', 'vi', 'ja', 'es', 'fr', 'de', 'it', 'pt', 'nl', 'pl', 'el', 'ar'], url: HF + 'handy-computer/cohere-transcribe-2.0-nano-gguf/resolve/e964315c3683c5c767418452ccce0819f455ac11/cohere-transcribe-2.0-nano-Q8_0.gguf', size: 527797280, sha: '2afb16bce03e75f2c25aefc3dbc0eaba8734a98a6ddb3bba50147d6b6fcbcd89' },
+ { id: 'ru', kind: 'asr', tier: 'a', file: 'gigaam-ml.gguf', langs: ['ru', 'kk', 'ky', 'be', 'hy', 'ro', 'ka', 'az', 'tg'], url: HF + 'handy-computer/gigaam-multilingual-v2-e2e-rnnt-gguf/resolve/900498822f139362454a97a487a9e9778ca57b01/gigaam-multilingual-v2-e2e-rnnt-Q8_0.gguf', size: 827548800, sha: '7918692c4479aef98a73df426df7d0487919676880f5ce667d8c484413cfaf03' },
+ { id: 'asia', kind: 'asr', tier: 'b', file: 'qwen3-asr.gguf', langs: ['th', 'id', 'yue', 'hi'], url: HF + 'handy-computer/Qwen3-ASR-0.6B-gguf/resolve/7e7c69a577fa2725dfedbe34b5e999336e30a19b/Qwen3-ASR-0.6B-Q8_0.gguf', size: 850423456, sha: 'f081b2d5e23bd669d92cc331d722a8a0681943b8e6f34b48996fd5c319b5acd8' },
+ { id: 'mt', kind: 'mt', tier: 'b', file: 'hy-mt3.gguf', url: HF + 'tencent/Hy-MT3-1.8B-GGUF/resolve/02969629feae5b30a9c084179517a5de188f8862/Hy-MT3-1.8B-Q4_K_M.gguf', size: 1348432160, sha: 'bae6e591103654ff43ef0de7d1492f6e6df1f955505f6bb2cc52e86fc399a942' },
+ { id: 'lo', kind: 'asr', tier: 'c', file: 'lao.bin', langs: ['lo'], url: HF + 'SiangLao/xls-r-lao-asr/resolve/dfc9daab5b2bdf523b01a937ea31e144af5d23c1/model.safetensors', size: 1262041180, sha: '0282c350405915a500648ae0dca13cc5523cac618c5b80984eec0840259a017a', out: { size: 355108096, sha: '8f089a9d2ad8579750ecb9f80c49ba47606fb264e87ed7a8ec80db9c0f90843e' } },
+ { id: 'sum', kind: 'sum', tier: '', file: 'gemma4-e2b.gguf', url: HF + 'unsloth/gemma-4-E2B-it-qat-GGUF/resolve/66a399f68ddd113b06dff02fca9523e55465d11d/gemma-4-E2B-it-qat-UD-Q4_K_XL.gguf', size: 2620370976, sha: 'e531007218dfab990486a5de7676a6932d6ea8dea233d1f698d7c21cf8a16889' } ];
+const SRC = { a: ['ko', 'en', 'zh', 'vi', 'ru', 'ja', 'es', 'fr', 'de', 'it', 'pt', 'nl', 'pl', 'kk', 'ky', 'be', 'hy', 'ro', 'ka', 'az'], b: ['th', 'id', 'yue', 'hi', 'ar', 'el', 'tg'], c: ['lo'] };
+const TGT = { a: ['en', 'zh'], b: ['ko', 'vi', 'ru', 'ja', 'th', 'id', 'es', 'fr', 'de', 'it', 'pt', 'nl', 'pl', 'uk', 'tr', 'ms', 'fil', 'hi', 'ar'], c: ['lo', 'mn'] };
+// 번역 모델이 아는 이름
+const EN = Object.fromEntries('zh:Chinese,it:Italian,km:Khmer,en:English,de:German,my:Burmese,fr:French,vi:Vietnamese,fa:Persian,pt:Portuguese,ms:Malay,gu:Gujarati,es:Spanish,id:Indonesian,ur:Urdu,ja:Japanese,fil:Filipino,te:Telugu,tr:Turkish,hi:Hindi,mr:Marathi,ru:Russian,zh-Hant:Traditional Chinese,he:Hebrew,ar:Arabic,pl:Polish,bn:Bengali,ko:Korean,cs:Czech,ta:Tamil,th:Thai,nl:Dutch,uk:Ukrainian,bo:Tibetan,mn-Mong:Traditional Mongolian,yue:Cantonese,kk-Arab:Arabic Kazakh,ug:Uyghur,el:Greek,cy:Welsh,si:Sinhala,ro:Romanian,ca:Catalan,pa:Punjabi,hu:Hungarian,gl:Galician,sd:Sindhi,bg:Bulgarian,eu:Basque,as:Assamese,sr:Serbian,af:Afrikaans,or:Odia,hr:Croatian,lb:Luxembourgish,kn:Kannada,sk:Slovak,mt:Maltese,ml:Malayalam,sl:Slovenian,eo:Esperanto,sa:Sanskrit,sq:Albanian,yi:Yiddish,lo:Lao,mk:Macedonian,hy:Armenian,jv:Javanese,be:Belarusian,ka:Georgian,su:Sundanese,lt:Lithuanian,az:Azerbaijani,ceb:Cebuano,lv:Latvian,uz:Uzbek,war:Waray,et:Estonian,ky:Kyrgyz,sw:Swahili,fi:Finnish,tk:Turkmen,am:Amharic,sv:Swedish,tg:Tajik,so:Somali,da:Danish,tt:Tatar,mg:Malagasy,nb:Norwegian,ba:Bashkir,ht:Haitian Creole,nn:Norwegian Nynorsk,ku:Kurdish,kk:Cyrillic Kazakh,is:Icelandic,ckb:Central Kurdish,mn:Cyrillic Mongolian,ga:Irish,ps:Pashto,gd:Scottish Gaelic,ne:Nepali'.split(',').map(x => x.split(':')));
+const NO = ['bo', 'mn-Mong', 'kk-Arab']; // 재 보니 다른 글자가 섞여 뺀다
+TGT.d = Object.keys(EN).filter(c => !NO.includes(c) && !TGT.a.includes(c) && !TGT.b.includes(c) && !TGT.c.includes(c));
+const tierOf = (T, c) => Object.keys(T).find(k => T[k].includes(c));
+const srcPack = c => PACKS.find(p => p.langs && p.langs.includes(c)), tgtPack = (s, t) => PACKS.find(p => p.id === (s === 'lo' || t === 'lo' ? 'sum' : 'mt'));
+const OWN = { ko: { 'nb': '노르웨이어', 'nn': '노르웨이어 (뉘노르스크)', 'zh': '중국어 (간체)', 'zh-Hant': '중국어 (번체)', 'yue': '광둥어', 'ckb': '중앙 쿠르드어' }, en: { 'nb': 'Norwegian', 'zh': 'Chinese (simplified)', 'zh-Hant': 'Chinese (traditional)', 'yue': 'Cantonese' } }, dn = {};
+const name = (c, ui, src) => src && c === 'zh' ? (ui === 'ko' ? '중국어' : 'Chinese') : (OWN[ui] || {})[c] || ((dn[ui] ||= new Intl.DisplayNames([ui], { type: 'language' })).of(c) || EN[c]);
+const RTL = /^(ar|he|fa|ur|ps|ug|sd|yi|ckb|kk-Arab)$/;
+const GCLangs = { PACKS, SRC, TGT, EN, tierOf, srcPack, tgtPack, name, RTL }; if (typeof module === 'object' && module.exports) module.exports = GCLangs; else window.GCLangs = GCLangs;
+})();

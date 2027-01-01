@@ -1,0 +1,596 @@
+THIRD-PARTY NOTICES
+
+고캡션에 함께 들어 있거나 앱이 내려받는 다른 분들의 소프트웨어, 모델, 글꼴과 그 사용권입니다.
+Third-party software, models and fonts bundled with or downloaded by GoCaption.
+
+고캡션 GoCaption이 쓰는 것 / Components used by GoCaption
+
+KoASR-Nano-450M V5.1.3 (Q8_0 GGUF), Woonggi Min, Apache License 2.0
+  https://huggingface.co/minpeter/koasr-nano-450m-gguf
+  Based on Cohere Transcribe 2 Nano, Cohere and Cohere Labs, Apache License 2.0
+  https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano
+  Training data attribution: KoASR-DATA_ATTRIBUTION.md
+Cohere Transcribe 2 Nano (Q8_0 GGUF), Cohere and Cohere Labs, Apache License 2.0
+  https://huggingface.co/handy-computer/cohere-transcribe-2.0-nano-gguf
+GigaAM-Multilingual-v2 (Q8_0 GGUF), ai-sage, MIT License
+  https://huggingface.co/handy-computer/gigaam-multilingual-v2-e2e-rnnt-gguf
+Qwen3-ASR-0.6B (Q8_0 GGUF), Qwen team, Alibaba Cloud, Apache License 2.0
+  https://huggingface.co/handy-computer/Qwen3-ASR-0.6B-gguf
+XLS-R Lao ASR, SiangLao, Apache License 2.0
+  https://huggingface.co/SiangLao/xls-r-lao-asr
+  Changed: the app converts the downloaded weights to 8-bit integers (lao.bin) and runs them with its own graph (lao.onnx).
+Hy-MT3-1.8B (Q4_K_M GGUF), Tencent, Apache License 2.0
+  https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF
+Gemma 4 E2B IT (QAT GGUF by Unsloth), Google DeepMind, Apache License 2.0
+  https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF
+The model files above are not included in this package. The app downloads each one from its address only when you choose it.
+Silero VAD v6.2, Silero Team, MIT License
+transcribe.cpp 0.6.0, MIT License / ggml, MIT License / miniz, MIT License
+node-llama-cpp 3.22.5, MIT License / llama.cpp, MIT License
+ONNX Runtime 1.23.2, Microsoft, MIT License
+Koffi, MIT License
+Other Node.js modules: node-modules-LICENSES.txt
+Electron and Chromium, see electron-LICENSE.txt and chromium-LICENSES.html
+Pretendard, Kil Hyung-jin, SIL Open Font License 1.1
+Gamja Flower, YoonDesign Inc., SIL Open Font License 1.1 (used on the blackboard)
+Microsoft Visual C++ Runtime 14.51 (msvcp140, msvcp140_1, msvcp140_atomic_wait, vcruntime140, vcruntime140_1), (c) Microsoft Corporation
+Except for the Lao model, the model files are unmodified; the app only renames them.
+
+윈도우용 묶음에는 licenses 폴더에 전체 글이 들어 있습니다. The Windows package includes the full texts in its licenses folder.
+
+==============================================================================
+Pretendard
+==============================================================================
+Copyright (c) 2021 Kil Hyung-jin, with Reserved Font Name Pretendard. https://github.com/orioncactus/pretendard
+
+이 폴더(app/fonts)의 글꼴은 아래 글꼴에서 쓸 글자만 남기고 woff2로 바꾼 것입니다. 원래 이름은 예약된 이름일 수 있어서 글꼴 안의 이름을 "Shortable <약칭>"으로 바꿨습니다.
+모두 SIL Open Font License 1.1을 따릅니다. 글꼴만 따로 팔 수 없습니다.
+
+- BHS: Black Han Sans Regular. Copyright 2015 The Black Han Sans Project Authors (https://github.com/zesstype/Black-Han-Sans)
+- DOH: Do Hyeon Regular. Copyright 2018 The Do Hyeon Project Authors
+- DON: Dongle Bold. Copyright 2021 The Dongle Project Authors (https://github.com/yangheeryu/Dongle)
+- GAE: Gaegu Bold. Copyright 2018 The Gaegu Project Authors
+- GAS: Gasoek One Regular. Copyright 2022 The Gasoek Project Authors (https://github.com/JAMO-TYPEFACE/Gasoek)
+- GOW: Gowun Batang Bold. Copyright 2021 The Gowun Batang Project Authors (https://github.com/yangheeryu/Gowun-Batang)
+- JB: JetBrains Mono Bold. Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+- JUA: Jua Regular. Copyright 2018 The BM JUA Project Authors
+- P7: Pretendard Bold. Copyright © 2023 Kil Hyung-jin
+- P8: Pretendard ExtraBold. Copyright © 2023 Kil Hyung-jin
+- P9: Pretendard Black. Copyright © 2023 Kil Hyung-jin
+- PEN: Nanum Pen Regular. Copyright © 2010 NHN Corporation. All rights reserved. Font designed by Sandoll Communications Inc.
+- PIX: Galmuri11 Bold. Copyright (c) 2019-2025 Lee Minseo (quiple@quiple.dev)
+
+Pretendard에는 Inter(Copyright 2016 The Inter Project Authors)와 본고딕(Copyright 2014-2021 Adobe, Reserved Font Name 'Source')의 글자가 들어 있습니다.
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+==============================================================================
+Gamja Flower
+==============================================================================
+Copyright (c) YoonDesign Inc. All Rights Reserved.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+==============================================================================
+Apache License 2.0
+==============================================================================
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+==============================================================================
+llama.cpp
+==============================================================================
+MIT License
+
+Copyright (c) 2023-2026 The ggml authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+ONNX Runtime
+==============================================================================
+MIT License
+
+Copyright (c) Microsoft Corporation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+KoASR training data attribution
+==============================================================================
+# KoASR V5.1.3 (`Nano 450M` & `Pico 300M`) — Data, Teacher & Benchmark Attribution Manifest
+
+> **License & Provenance Guarantee**: Every audio waveform, ground-truth transcript, synthetic prompt, background noise track, and teacher-generated pseudo-label used to train, distill, or select **KoASR-Nano-450M (V5.1.3)** and **KoASR-Pico-300M (V5.1.3)** (`Apache-2.0`) is **100% commercially permissive** (`CC-BY-4.0`, `CC-BY-3.0`, `CC0-1.0`, `Public Domain`, `MIT`, `Apache-2.0`, or first-party author-owned audio released under `CC-BY-4.0`).
+> - **0% Non-Commercial (`NC`) or ShareAlike (`SA`) audio/music**
+> - **0% AI Hub restricted datasets in training or dev** (`KsponSpeech` and `Gate 6B` are strictly zero-shot local evaluation only)
+> - **0% Copyrighted K-Pop in training or dev** (`KoPop-Bench-200` is strictly zero-shot local evaluation only)
+> - **0% Google SVQ in training or dev** (`SVQ-6520` is strictly zero-shot evaluation only)
+> - **0% Closed/Proprietary Third-Party STT, TTS, or LLM APIs in V5.1.3 public training data** (all pseudo-labels and synthetic speech are generated strictly via self-hosted `Apache-2.0` / `MIT` open-weight models)
+
+---
+
+## 1. Fail-Closed Source → License Allowlist (Train & Leak-Free $J_{\text{dev}}$ Pools)
+
+An explicit fail-closed `SOURCE_LICENSE_ALLOWLIST` is enforced before every training run. Any unknown source or any record carrying an `NC`, `SA`, `PRO`, or restricted tag raises an immediate fatal exception during manifest assembly.
+
+### 1.1 Human-Verified Commercial-Safe Sources (Train + Official $J_{\text{dev}}$ Folds)
+
+| Canonical `source` | Split(s) (`<= 27.5s` Decontaminated) | Lang | Exact License | Label Treatment | Attribution & Upstream Link |
+| :--- | :--- | :---: | :--- | :--- | :--- |
+| `zeroth_korean_train` | Train (`16,302`) & `zeroth_dev` (`390`, 7 disjoint speakers) | `ko` | `CC-BY-4.0` | Human-verified (`nopnc` read speech; exact monotonic + bipartite speaker/prompt isolation) | **Zeroth-Korean** (OpenSLR-40), created by Lucas Jo (Atlas Guide) & Good Listener. [openslr.org/40](https://www.openslr.org/40/) · [kresnik/zeroth_korean](https://huggingface.co/datasets/kresnik/zeroth_korean) |
+| `taps_acoustic` | Train (`3,968`, 40 speakers) & `taps_dev` (`999`, 10 disjoint speakers) | `ko` | `CC-BY-4.0` | Human-verified acoustic condenser mic channel only (**100% of `taps_throat` accelerometer clips excluded**; crossing sentences/5-grams purged from Train) | **TAPS (Throat and Acoustic Pairing Speech Dataset)**. [huggingface.co/datasets/yskim3271/Throat_and_Acoustic_Pairing_Speech_Dataset](https://huggingface.co/datasets/yskim3271/Throat_and_Acoustic_Pairing_Speech_Dataset) |
+| `google_fleurs_ko` | Train (`2,304`) & `dev` (`224`) | `ko` | `CC-BY-4.0` | Human-verified punctuated encyclopedic read speech | **Google FLEURS (`ko_kr`)**, Conneau et al. (SLT 2022). [huggingface.co/datasets/google/fleurs](https://huggingface.co/datasets/google/fleurs) |
+| `common_voice_19_ko` | Train (`1,269`, 55 clients) & `dev` (`316`, 5 disjoint clients; `0` `client_id` or sentence overlap across `train`/`dev`/`test`) | `ko` | `CC0-1.0` | Human-validated crowd speech (`down_votes == 0` filter; parenthetical Hanja stripped) | **Mozilla Common Voice Corpus 19.0 (`ko`)**, CC0-1.0 public domain dedication. [commonvoice.mozilla.org](https://commonvoice.mozilla.org/) |
+| `google_fleurs_en_us` | Train (`2,559`) & `dev` (`379`) | `en` | `CC-BY-4.0` | Human-verified true-case punctuated English replay | **Google FLEURS (`en_us`)**, Conneau et al. (SLT 2022). [huggingface.co/datasets/google/fleurs](https://huggingface.co/datasets/google/fleurs) |
+| `google_fleurs_fr_fr` | Train (`1,200`) & `dev` (`120` held-out validation slice) | `fr` | `CC-BY-4.0` | Human-verified French replay added in V5.1.x to prevent European-language drift | **Google FLEURS (`fr_fr`)**, Conneau et al. (SLT 2022). [huggingface.co/datasets/google/fleurs](https://huggingface.co/datasets/google/fleurs) |
+| `google_fleurs_de_de` | Train (`1,100`) & `dev` (`120` held-out validation slice) | `de` | `CC-BY-4.0` | Human-verified German replay added in V5.1.x to prevent European-language drift | **Google FLEURS (`de_de`)**, Conneau et al. (SLT 2022). [huggingface.co/datasets/google/fleurs](https://huggingface.co/datasets/google/fleurs) |
+| `google_fleurs_ja_jp` | Train (`750`) & `dev` (`240`) | `ja` | `CC-BY-4.0` | Human-verified Japanese replay & $J_{\text{dev}}$ CJK non-regression fold | **Google FLEURS (`ja_jp`)**, Conneau et al. (SLT 2022). [huggingface.co/datasets/google/fleurs](https://huggingface.co/datasets/google/fleurs) |
+| `google_fleurs_cmn_hans_cn` | Train (`750`) & `dev` (`240`) | `zh` | `CC-BY-4.0` | Human-verified Simplified Mandarin replay & $J_{\text{dev}}$ CJK non-regression fold | **Google FLEURS (`cmn_hans_cn`)**, Conneau et al. (SLT 2022). [huggingface.co/datasets/google/fleurs](https://huggingface.co/datasets/google/fleurs) |
+| `dev_silence_100` | `100` clips ($J_{\text{dev}}$ hallucination safety gate) | `silence` | `CC0-1.0` | First-party deterministic synthetic digital zeros, dither, HVAC room-tone, and ambient mic floor (`human_gt_text=""`) | Generated deterministically by the KoASR pipeline. |
+
+### 1.2 Open-Weight Multi-Teacher Relabeled Audio Sources (Train Only — `0` Clips in $J_{\text{dev}}$)
+
+All sources below have `human_verified = False`, `human_gt_text = None`, and are relabeled exclusively via our self-hosted `Apache-2.0` / `MIT` multi-teacher ensemble (with technical English orthographic normalization applied in V5.1.3 to clean up Hangul-transliterated English acronyms):
+
+| Canonical `source` | Lang | Exact License | Provenance & Attribution Link |
+| :--- | :---: | :--- | :--- |
+| `youtube_ccby` | `ko` | `CC-BY-3.0` | Curated Korean tech/science/policy YouTube videos explicitly licensed under **YouTube Creative Commons Attribution (CC BY 3.0)** (excluding all 69 `eval_real_names` holdout `video_id`s). |
+| `wikimedia_ccby` | `ko` | `CC-BY-3.0` | Korean interview and public broadcast clips from **Wikimedia Commons** licensed under `CC-BY-3.0`. |
+| `voa_korean_pd` | `ko` | `Public Domain` | **Voice of America (VOA) Korean Service** (USAGM) broadcasts — U.S. Federal Government works in the worldwide public domain pursuant to `17 U.S.C. § 105`. [voakorea.com](https://www.voakorea.com/) |
+| `librivox_korean_pd` | `ko` | `Public Domain` | **LibriVox** volunteer Korean audiobooks dedicated to the Public Domain (`CC0` / Public Domain Mark 1.0) reading public-domain Korean literary works by **Na Do-hyang** (d. 1926), **Hyun Jin-geon** (d. 1943), and **Ahn Guk-seon** (*Geumsu Hoeuirok*, 1908). [librivox.org](https://librivox.org/) |
+| `yodas2_tiera` / `yodas2_cs` | `ko` | `CC-BY-3.0` | Korean & Korean–English code-switching subsets derived from **YODAS / YODAS2** Creative Commons (`CC-BY-3.0`) speech shards, strictly decontaminated against all evaluation holdouts. [espnet/yodas2](https://huggingface.co/datasets/espnet/yodas2) |
+| `minds14_ko` | `ko` | `CC-BY-4.0` | **PolyAI/minds14 (`ko-KR`)** e-banking spoken queries (`579` clips), relabeled via the open-weight 3-teacher ensemble. [PolyAI/minds14](https://huggingface.co/datasets/PolyAI/minds14) |
+| First-party owner-recorded dictation (`x1c_builtin_train`) | `ko`, `en` | `CC-BY-4.0` | First-party built-in microphone dictation recordings (`206` clips) authored and owned 100% by the project author (`minpeter`) and released under `CC-BY-4.0`. Chronologically and parent-recording isolated from all test splits (`Gate 2C`, `Gate 6A`, `AirPods-53`). |
+
+---
+
+## 2. Background Noise, BGM & Open-Weight Synthetic TTS Provenance (V5.1.3)
+
+1. **MUSAN (`OpenSLR-17`) Per-File License Filter (`0% NC / 0% SA`)**:
+   - Upstream **MUSAN** (Snyder et al., 2015; [openslr.org/17](https://www.openslr.org/17/)) includes Jamendo music tracks under `CC-BY-NC` and `CC-BY-SA`, which are incompatible with `Apache-2.0` commercial training.
+   - **Mandatory Fail-Closed Filter**: Every noise/BGM mixing script parses per-directory `ANNOTATIONS` files before loading any waveform and **admits strictly files licensed under `{"CC0", "Public Domain", "Public Domain Mark 1.0", "CC-BY", "CC-BY-3.0", "CC-BY-4.0"}`** (`929` noise + `327` music tracks admitted, `0` NC/SA/unannotated tracks admitted).
+2. **V4 Synthetic Multi-Speaker Korean Personal Names (`5,500` clips, `Apache-2.0`)**:
+   - Generated exclusively with self-hosted open-weight **`Qwen/Qwen3-TTS`** (`Apache-2.0`) over compositional Korean personal-name prompts filtered through `ZeroLeakageBlocker` (disjoint from all 240 `Gate 5B` unseen evaluation names).
+3. **V5.1.3 Open Bilingual KO–EN Code-Switching & Hotword Corpus (`7,937` clips / `13.32 h`, `100% Apache-2.0`)**:
+   - Synthesized entirely on self-hosted GPUs using **3 open-weight `Qwen/Qwen3-TTS-1.7B` (`Apache-2.0`) engines across 80 distinct voices**:
+     - `Qwen/Qwen3-TTS-12Hz-1.7B-Base` (`2,700` clips): Zero-shot voice cloning from 48 real `CC-BY-4.0` / `CC0-1.0` Korean speakers (`Zeroth-Korean`, `TAPS`, `Common Voice 19`).
+     - `Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice` (`3,237` clips): 8 built-in studio speakers (`aiden`, `dylan`, `eric`, `ono_anna`, `ryan`, `serena`, `sohee`, `uncle_fu`).
+     - `Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign` (`2,000` clips): 24 diverse bilingual Korean–English speaking personas across developer, office, finance, medical, and everyday dictation domains.
+   - Every prompt is checked through `ZeroLeakageBlocker` against `HiKE`, `TeamUNIVA`, `FLEURS`, `Gate 5B`, `Gate 6A`, `Gate 6B`, `AirPods-53`, and `X1C` (`0` overlap).
+
+---
+
+## 3. Self-Hosted Open-Weight Models Used for Relabeling, Synthesis & Distillation
+
+Zero third-party hosted APIs (`Soniox`, `ElevenLabs`, `OpenAI`, `Gemini`, `Solar`, `DeepSeek API`, `Qwen-Max API`) are used anywhere in the `Apache-2.0` (`KoASR-Nano-450M` and `KoASR-Pico-300M`) training pipelines:
+
+| Role | Model Repository | License | Usage in V5.1.3 |
+| :--- | :--- | :---: | :--- |
+| Base Student Architecture | `CohereLabs/cohere-transcribe-2.0-nano` | `Apache-2.0` | 456M (`24L/4L`) initialization for `KoASR-Nano-450M`; pruned `14L/4L` (`308M`) initialization for `KoASR-Pico-300M`. |
+| Primary STT & Online KD Teacher | `CohereLabs/cohere-transcribe-2.0` | `Apache-2.0` | 2.0B teacher for dual (`<|verbatim|>` + `<|clean|>`) decoding, online Top-64 logit & 1024-D projector KD, and Stage 4 10ms alignment distillation. |
+| Pico Online Distillation Teacher | `minpeter/koasr-nano-450m` (`V5.1.3`) | `Apache-2.0` | 456M pure `Apache-2.0` online KD teacher for `KoASR-Pico-300M (V5.1.3)`. |
+| Secondary & Tertiary STT Teachers | `Qwen/Qwen3-ASR-1.7B`, `openai/whisper-large-v3`, `mistralai/voxtral-mini-2602` | `Apache-2.0` / `MIT` | Self-hosted multi-family acoustic consensus relabeling. |
+| Deletion-Only `<|clean|>` Arbitrator | `Qwen/Qwen3-14B-AWQ` | `Apache-2.0` | Self-hosted `vLLM` deletion-only Korean disfluency stripping guarded by `is_word_subsequence` and `deletion_ratio <= 0.45`. |
+| Synthetic Speech Generators | `Qwen/Qwen3-TTS-12Hz-1.7B-{Base,CustomVoice,VoiceDesign}` | `Apache-2.0` | Self-hosted synthesis of the 5,500 personal-name clips and 7,937 bilingual KO–EN code-switching clips. |
+
+---
+
+## 4. Strictly Isolated Zero-Shot & Holdout Evaluation Benchmarks (`0%` Train / `0%` $J_{\text{dev}}$)
+
+All evaluation benchmarks below are enforced by `ZeroLeakageBlocker` (exact normalized text & NFD-Jamo for `len >= 2`, word 5-grams, char 3-gram Jaccard `>= 0.48`, `video_id`, `parent_id`, `client_id`, and `pcm_sha256`):
+
+| Benchmark | Clips | Upstream License | Isolation & Legal Boundary |
+| :--- | :---: | :--- | :--- |
+| **`TeamUNIVA/ko_asr_benchmarks`** (`16k` & `8k`) | `1,395` (`CV-ko` 564, `FLEURS-ko` 382, `Zeroth test` 449) | `CC0-1.0` / `CC-BY-4.0` | Official public Korean ASR test splits; 100% blocked in `ZeroLeakageBlocker`. |
+| **`thetaone-ai/HiKE`** (EACL 2026) | `1,121` | Benchmark Eval License ([thetaone-ai/HiKE](https://huggingface.co/datasets/thetaone-ai/HiKE)) | Korean–English code-switching evaluation benchmark; 100% text-blocked in `ZeroLeakageBlocker`. |
+| **6-Language `google/fleurs` Test** | `ko_kr`, `en_us`, `ja_jp`, `de_de`, `fr_fr`, `cmn_hans_cn` | `CC-BY-4.0` | Official test splits; all test transcripts blocked in `ZeroLeakageBlocker`. |
+| **`KsponSpeech` (`Gate 6B` Human Disfluency)** | `481` (`632` annotated fillers/stutters) | AI Hub Research/Eval Terms | **Strictly local zero-shot evaluation only (`0%` AI Hub audio or text in Train/Dev; never redistributed)**. |
+| **Google SVQ (`ko_kr`) — `SVQ-6520`** | `6,520` | `CC-BY-4.0` ([google/svq](https://huggingface.co/datasets/google/svq)) | **100% held out (`0` clips in Train or Dev)** for true zero-shot evaluation. |
+| **Hardware, Silence & Hotword Gates (`Silence-290`, `AirPods-53`, `X1C-BuiltIn-37`, `Gate 6A-43`, `Gate 5B-240`)** | `290` + `53` + `37` + `43` + `240` | `CC-BY-4.0` / `CC0-1.0` / `Apache-2.0` | Disjoint speakers, parent recordings, `pcm_sha256`, and unseen target names blocked across Train and Dev. |
